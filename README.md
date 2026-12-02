@@ -1,1 +1,1 @@
-act 5 ngani
+Activity 5: Fetching External Data (Single-Screen Exercise)
